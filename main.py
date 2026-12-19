@@ -11,10 +11,10 @@ ENTRY = (
     "LateAgain turns a panicked morning into a boss-ready excuse in one tap "
     "— like: 'My alarm clock filed for divorce and took the snooze button "
     "in the settlement.' Pick your disaster (traffic, cat, coffee, cosmic "
-    "bad luck), set believability from honest to heroic, and get a fresh "
-    "one-liner plus a polite follow-up to copy to your manager. Save "
-    "favorites and never reuse the train story twice. Download LateAgain "
-    "and be unforgettably late."
+    "bad luck), slide believability from honest to heroic, and copy a fresh "
+    "one-liner plus a polite follow-up for your manager. History flags "
+    "repeats, favorites save your best work, and it works offline. Be late. "
+    "Sound legendary."
 )
 
 
